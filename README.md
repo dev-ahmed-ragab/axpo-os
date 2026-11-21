@@ -19,7 +19,7 @@
 
 ### 🌟 Key Highlights
 
-- **Instant Recruiter & Guest Mode:** Direct zero-friction access to all 12 live enterprise modules without authentication barriers.
+- **Instant Recruiter & Guest Mode:** Direct zero-friction access to all 13 live enterprise modules without authentication barriers.
 - **Modern 2026 Stack:** Powered by Next.js 16 (App Router) + React 19 with native React Compiler, Tailwind CSS v4, and Biome tooling.
 - **Dynamic Theming Engine:** Runtime switching between 4 distinct design presets (**Neutral**, **Tangerine**, **Neo Brutalism**, and **Soft Pop**), alongside light/dark modes and custom layout toggling (compact, wide, floating sidebars).
 - **Comprehensive Workspace Applications:** Native Mail client, real-time-styled internal Chat, Kanban project board, interactive Task manager, and FullCalendar integration.
@@ -40,6 +40,7 @@
 | **Academy (LMS)** | `/dashboard/academy` | Course progress, student completion metrics, and scheduling calendars. |
 | **Patient Telemetry** | `/dashboard/patient-monitoring`| Clinical telemetry, vital monitoring, room occupancy, and patient triage alerts. |
 | **HR & Workforce Ops** | `/dashboard/hr` | Global headcount telemetry, payroll run-rate, leave triage, ATS pipeline, and talent directory. |
+| **Point of Sale (POS)** | `/dashboard/pos` | In-store checkout terminal, fast-tap catalog, cash drawer reconciliation, and ticket journal. |
 | **Enterprise Governance**| `/dashboard/roles` & `/users` | Granular Role-Based Access Control (RBAC), permission matrices, and user audit logs. |
 | **Workspace Suite** | `/mail`, `/chat`, `/kanban`, `/tasks`, `/calendar` | Complete productivity ecosystem built with high density and accessible UX. |
 

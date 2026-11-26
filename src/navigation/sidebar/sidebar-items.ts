@@ -172,10 +172,9 @@ export const sidebarItems: NavGroup[] = [
       {
         id: "restaurant",
         title: "Restaurant",
-        url: "/dashboard/coming-soon",
+        url: "/dashboard/restaurant",
         icon: UtensilsCrossed,
-        badge: "soon",
-        disabled: true,
+        badge: "new",
       },
       {
         id: "hotel",

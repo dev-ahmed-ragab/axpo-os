@@ -150,10 +150,9 @@ export const sidebarItems: NavGroup[] = [
       {
         id: "healthcare",
         title: "Healthcare",
-        url: "/dashboard/coming-soon",
+        url: "/dashboard/healthcare",
         icon: Stethoscope,
-        badge: "soon",
-        disabled: true,
+        badge: "new",
       },
       {
         id: "pos",

@@ -19,7 +19,7 @@
 
 ### 🌟 Key Highlights
 
-- **Instant Recruiter & Guest Mode:** Direct zero-friction access to all 17 live enterprise modules without authentication barriers.
+- **Instant Recruiter & Guest Mode:** Direct zero-friction access to all 18 live enterprise modules without authentication barriers.
 - **Modern 2026 Stack:** Powered by Next.js 16 (App Router) + React 19 with native React Compiler, Tailwind CSS v4, and Biome tooling.
 - **Dynamic Theming Engine:** Runtime switching between 4 distinct design presets (**Neutral**, **Tangerine**, **Neo Brutalism**, and **Soft Pop**), alongside light/dark modes and custom layout toggling (compact, wide, floating sidebars).
 - **Comprehensive Workspace Applications:** Native Mail client, real-time-styled internal Chat, Kanban project board, interactive Task manager, and FullCalendar integration.
@@ -45,6 +45,7 @@
 | **Restaurant & Dining** | `/dashboard/restaurant` | Interactive dining room floor plan, live kitchen display system (KDS), table turn tracking, and reservations ledger. |
 | **Hotel & Hospitality** | `/dashboard/hotel` | Interactive room & floor operations grid, housekeeping turnover queue, RevPAR/ADR telemetry, and guest reservations ledger. |
 | **Healthcare & Clinical Ops** | `/dashboard/healthcare` | Hospital ward & bed capacity grid, ER triage queue, physician duty roster, and patient appointments ledger. |
+| **Security & Audit Center** | `/dashboard/security` | WAF defense nodes, SOC 2/ISO 27001 compliance controls, CVE triage queue, and immutable security audit ledger. |
 | **Enterprise Governance**| `/dashboard/roles` & `/users` | Granular Role-Based Access Control (RBAC), permission matrices, and user audit logs. |
 | **Workspace Suite** | `/mail`, `/chat`, `/kanban`, `/tasks`, `/calendar` | Complete productivity ecosystem built with high density and accessible UX. |
 

@@ -1,0 +1,167 @@
+[
+  {
+    "id": "AUD-901",
+    "eventName": "Credential Stuffing Burst Blocked",
+    "actorOrIp": "185.220.101.44",
+    "targetResource": "Edge WAF Gateway EU-Central",
+    "framework": "GDPR",
+    "severity": "critical",
+    "status": "blocked",
+    "timestamp": "2026-11-29T20:54:00Z",
+    "details": "WAF-AUTH-409 triggered 1,420 req/min rate limit"
+  },
+  {
+    "id": "AUD-902",
+    "eventName": "Unauthorized Bastion SSH Probe",
+    "actorOrIp": "91.214.124.18",
+    "targetResource": "Privileged Access Bastion",
+    "framework": "ISO 27001",
+    "severity": "high",
+    "status": "investigating",
+    "timestamp": "2026-11-29T20:41:00Z",
+    "details": "Repeated invalid ed25519 key handshake"
+  },
+  {
+    "id": "AUD-903",
+    "eventName": "L7 Volumetric Spike Scrubbed",
+    "actorOrIp": "45.155.205.90",
+    "targetResource": "DDoS Anycast Scrubbing",
+    "framework": "ISO 27001",
+    "severity": "high",
+    "status": "mitigated",
+    "timestamp": "2026-11-29T20:28:00Z",
+    "details": "4.1k malformed HTTP/2 frames dropped at edge"
+  },
+  {
+    "id": "AUD-904",
+    "eventName": "OpenSSL Dependency Advisory",
+    "actorOrIp": "ci-scanner@axpo.internal",
+    "targetResource": "Telemetry Ingestion Mesh",
+    "framework": "HIPAA",
+    "severity": "medium",
+    "status": "investigating",
+    "timestamp": "2026-11-29T20:15:00Z",
+    "details": "CVE-2026-3184 patch queued for canary rollout"
+  },
+  {
+    "id": "AUD-905",
+    "eventName": "SQL Injection Payload Rejected",
+    "actorOrIp": "103.145.13.72",
+    "targetResource": "Core API Cluster",
+    "framework": "SOC 2 Type II",
+    "severity": "high",
+    "status": "blocked",
+    "timestamp": "2026-11-29T19:52:00Z",
+    "details": "OWASP CRS 942100 matched query parameter"
+  },
+  {
+    "id": "AUD-906",
+    "eventName": "KMS Master Key Rotation",
+    "actorOrIp": "kms-rotator@axpo.internal",
+    "targetResource": "Primary KMS Encryption Vault",
+    "framework": "HIPAA",
+    "severity": "low",
+    "status": "verified",
+    "timestamp": "2026-11-29T19:30:00Z",
+    "details": "90-day automated envelope key rotation signed"
+  },
+  {
+    "id": "AUD-907",
+    "eventName": "SAML Assertion Replay Prevented",
+    "actorOrIp": "198.51.100.77",
+    "targetResource": "Zero-Trust SSO & SAML IdP",
+    "framework": "SOC 2 Type II",
+    "severity": "medium",
+    "status": "blocked",
+    "timestamp": "2026-11-29T19:10:00Z",
+    "details": "Expired IdP nonce rejected"
+  },
+  {
+    "id": "AUD-908",
+    "eventName": "PII Tokenization Audit Passed",
+    "actorOrIp": "compliance-bot@axpo.internal",
+    "targetResource": "PII Tokenization Store",
+    "framework": "GDPR",
+    "severity": "low",
+    "status": "verified",
+    "timestamp": "2026-11-29T18:45:00Z",
+    "details": "Zero unencrypted email/SSN columns detected"
+  },
+  {
+    "id": "AUD-909",
+    "eventName": "TLS 1.1 Downgrade Blocked",
+    "actorOrIp": "172.104.24.19",
+    "targetResource": "Payment Settlement Gateway",
+    "framework": "ISO 27001",
+    "severity": "medium",
+    "status": "blocked",
+    "timestamp": "2026-11-29T18:20:00Z",
+    "details": "Enforced minimum TLS 1.3 cipher suite"
+  },
+  {
+    "id": "AUD-910",
+    "eventName": "IAM Role Privilege Escalation Check",
+    "actorOrIp": "sec-ops@axpo.internal",
+    "targetResource": "Service Account Token Broker",
+    "framework": "SOC 2 Type II",
+    "severity": "low",
+    "status": "verified",
+    "timestamp": "2026-11-29T17:55:00Z",
+    "details": "Least-privilege policy diff approved"
+  },
+  {
+    "id": "AUD-911",
+    "eventName": "Cross-Site Scripting (XSS) Blocked",
+    "actorOrIp": "45.95.147.200",
+    "targetResource": "Edge WAF Gateway US-East",
+    "framework": "SOC 2 Type II",
+    "severity": "medium",
+    "status": "blocked",
+    "timestamp": "2026-11-29T17:30:00Z",
+    "details": "OWASP CRS 941100 filtered payload"
+  },
+  {
+    "id": "AUD-912",
+    "eventName": "Immutable Log Hash Anchored",
+    "actorOrIp": "audit-daemon@axpo.internal",
+    "targetResource": "Immutable Audit Log Archive",
+    "framework": "SOC 2 Type II",
+    "severity": "low",
+    "status": "verified",
+    "timestamp": "2026-11-29T17:00:00Z",
+    "details": "Hourly SHA-256 Merkle root committed"
+  },
+  {
+    "id": "AUD-913",
+    "eventName": "Anomalous API Scraping Throttled",
+    "actorOrIp": "194.26.135.88",
+    "targetResource": "Core API Cluster",
+    "framework": "GDPR",
+    "severity": "medium",
+    "status": "mitigated",
+    "timestamp": "2026-11-29T16:40:00Z",
+    "details": "Bot fingerprint challenged via WAF"
+  },
+  {
+    "id": "AUD-914",
+    "eventName": "Database Snapshot Encryption Verified",
+    "actorOrIp": "backup-svc@axpo.internal",
+    "targetResource": "Primary KMS Encryption Vault",
+    "framework": "HIPAA",
+    "severity": "low",
+    "status": "verified",
+    "timestamp": "2026-11-29T16:15:00Z",
+    "details": "AES-256-GCM cross-region replica checked"
+  },
+  {
+    "id": "AUD-915",
+    "eventName": "Expired Service Token Revoked",
+    "actorOrIp": "iam-watch@axpo.internal",
+    "targetResource": "Service Account Token Broker",
+    "framework": "ISO 27001",
+    "severity": "low",
+    "status": "mitigated",
+    "timestamp": "2026-11-29T15:50:00Z",
+    "details": "Stale CI deploy token automatically rotated"
+  }
+]
